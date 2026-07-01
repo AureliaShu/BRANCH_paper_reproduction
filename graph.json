@@ -1,0 +1,1 @@
+{"age": [], "gender": [], "marital_status": [], "city": [], "degree": ["major"], "major": ["university"], "university": [], "occupation": ["degree", "major"], "employer": ["occupation"], "income": ["occupation", "employer"], "children": ["marital_status"], "vehicles": ["income"], "autism": [], "ADHD": []}
